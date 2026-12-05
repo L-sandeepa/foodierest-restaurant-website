@@ -1,0 +1,1289 @@
+/* =================================
+   ROOT VARIABLES
+================================= */
+
+:root {
+    --bg-dark: #140E0C;
+    --bg-maroon: #4A151B;
+    --bg-light: #F9F7F5;
+    --bg-section: #F8FAFC;
+    --bg-card: #FFFFFF;
+
+    --primary-orange: #EA7C14;
+    --primary-orange-hover: #D46B0B;
+    --accent-price: #D3471C;
+
+    --text-dark: #1E1916;
+    --text-muted: #6B6560;
+    --text-light: #FFFFFF;
+}
+
+
+/* =================================
+   NAVBAR
+================================= */
+
+.navbar {
+    background-color: var(--bg-dark);
+    padding: 12px 0;
+}
+
+/* Logo */
+
+.navbar-brand {
+    color: var(--text-light);
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.navbar-brand:hover {
+    color: var(--text-light);
+}
+
+.navbar-brand i {
+    color: var(--primary-orange);
+    margin-right: 5px;
+}
+
+.navbar-brand span {
+    color: var(--primary-orange);
+}
+
+/* Navigation Links */
+
+.navbar .nav-link {
+    position: relative;
+    color: var(--text-light);
+    margin: 0 10px;
+    padding-bottom: 5px;
+    display: inline-block;
+    font-size: 13px;
+    transition: color 0.3s ease;
+}
+
+.navbar .nav-link::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 0;
+    height: 2px;
+    background-color: var(--primary-orange);
+    transition: width 0.3s ease;
+}
+
+.navbar .nav-link:hover,
+.navbar .nav-link.active {
+    color: var(--primary-orange);
+}
+
+.navbar .nav-link:hover::after,
+.navbar .nav-link.active::after {
+    width: 100%;
+}
+
+/* Navbar Reservation Button */
+
+.btn-nav {
+    background-color: var(--primary-orange);
+    color: var(--text-light);
+    border: 1px solid var(--primary-orange);
+    font-size: 13px;
+    font-weight: 600;
+    padding: 9px 16px;
+    border-radius: 20px;
+    transition: all 0.3s ease;
+}
+
+.btn-nav:hover {
+    background-color: var(--primary-orange-hover);
+    border-color: var(--primary-orange-hover);
+    color: var(--text-light);
+}
+
+/* Mobile Toggler */
+
+.navbar-toggler {
+    border: 1px solid var(--text-light);
+}
+
+.navbar-toggler:focus {
+    box-shadow: 0 0 0 0.2rem rgba(234, 124, 20, 0.35);
+}
+
+.navbar-toggler-icon {
+    filter: brightness(0) invert(1);
+}
+
+
+/* =================================
+   HERO SECTION
+================================= */
+
+.hero-section {
+    position: relative;
+    min-height: 390px;
+    display: flex;
+    align-items: center;
+    overflow: hidden;
+    background-color: var(--bg-dark);
+}
+
+/* Background Image */
+
+.hero-bg {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center 55%;
+    z-index: 0;
+}
+
+/* Dark Overlay */
+
+.hero-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        90deg,
+        rgba(20, 14, 12, 0.96) 0%,
+        rgba(20, 14, 12, 0.82) 38%,
+        rgba(20, 14, 12, 0.25) 75%,
+        rgba(20, 14, 12, 0.10) 100%
+    );
+    z-index: 1;
+}
+
+/* Hero Content */
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+    padding: 45px 0;
+}
+
+/* Subtitle */
+
+.hero-subtitle {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: var(--primary-orange);
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    margin-bottom: 18px;
+}
+
+.hero-subtitle span {
+    width: 22px;
+    height: 2px;
+    background-color: var(--primary-orange);
+}
+
+/* Main Heading */
+
+.hero-content h1 {
+    color: var(--text-light);
+    font-family: Georgia, serif;
+    font-size: 46px;
+    font-weight: 700;
+    line-height: 1.15;
+    margin-bottom: 15px;
+}
+
+/* Description */
+
+.hero-content p {
+    color: var(--text-light);
+    font-size: 14px;
+    line-height: 1.6;
+    max-width: 440px;
+    margin-bottom: 22px;
+}
+
+/* Hero Buttons */
+
+.hero-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 12px;
+}
+
+.hero-buttons .btn {
+    padding: 10px 18px;
+    font-size: 13px;
+    font-weight: 600;
+    border-radius: 25px;
+    transition: all 0.3s ease;
+}
+
+/* View Menu Button */
+
+.btn-menu {
+    background-color: var(--primary-orange);
+    color: var(--text-light);
+    border: 1px solid var(--primary-orange);
+}
+
+.btn-menu:hover {
+    background-color: var(--primary-orange-hover);
+    border-color: var(--primary-orange-hover);
+    color: var(--text-light);
+    transform: translateY(-2px);
+}
+
+/* Reservation Button */
+
+.btn-reservation {
+    background-color: transparent;
+    color: var(--text-light);
+    border: 1px solid var(--text-light);
+}
+
+.btn-reservation:hover {
+    background-color: var(--text-light);
+    color: var(--bg-dark);
+    transform: translateY(-2px);
+}
+
+
+/* =================================
+   HERO RESPONSIVE DESIGN
+================================= */
+
+@media (max-width: 767px) {
+
+    .hero-section {
+        min-height: 480px;
+    }
+
+    .hero-bg {
+        object-position: 65% center;
+    }
+
+    .hero-overlay {
+        background: linear-gradient(
+            90deg,
+            rgba(20, 14, 12, 0.92),
+            rgba(20, 14, 12, 0.65)
+        );
+    }
+
+    .hero-content {
+        padding: 55px 0;
+    }
+
+    .hero-content h1 {
+        font-size: 36px;
+    }
+
+    .hero-content p {
+        font-size: 13px;
+        max-width: 100%;
+    }
+
+    .hero-buttons {
+        gap: 10px;
+    }
+
+    .hero-buttons .btn {
+        padding: 10px 14px;
+        font-size: 12px;
+    }
+
+}
+
+@media (max-width: 380px) {
+
+    .hero-content h1 {
+        font-size: 32px;
+    }
+
+    .hero-buttons .btn {
+        padding: 9px 12px;
+        font-size: 11px;
+    }
+
+}
+
+
+/* =================================
+   ABOUT US SECTION
+================================= */
+
+.about-section {
+    background-color: var(--bg-section);
+    padding: 25px 0;
+}
+
+/* About Image */
+
+.about-image-wrapper {
+    width: 100%;
+    height: 180px;
+    overflow: hidden;
+    border-radius: 12px;
+}
+
+.about-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.4s ease;
+}
+
+.about-image-wrapper:hover .about-image {
+    transform: scale(1.05);
+}
+
+/* About Section Title */
+
+.about-header {
+    text-align: center;
+    margin-bottom: 24px;
+}
+
+.about-title-wrap {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+}
+
+.about-title-wrap span {
+    display: inline-block;
+    width: 28px;
+    height: 2px;
+    background-color: var(--primary-orange);
+}
+
+.about-title-wrap h2 {
+    color: var(--text-dark);
+    font-family: Georgia, serif;
+    font-size: 28px;
+    font-weight: 700;
+    margin-bottom: 0;
+}
+
+/* About Content */
+
+.about-content {
+    padding: 10px 0;
+}
+
+/* About Heading */
+
+.about-content h2 {
+    color: var(--text-dark);
+    font-family: Georgia, serif;
+    font-size: 28px;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+/* About Description */
+
+.about-content p {
+    color: var(--text-muted);
+    font-size: 13px;
+    line-height: 1.6;
+    margin-bottom: 18px;
+}
+
+
+/* =================================
+   ABOUT FEATURE ITEMS
+================================= */
+
+.about-features {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 45px;
+    margin-top: 12px;
+}
+
+/* Individual Feature */
+
+.feature-item {
+    flex: 0 1 auto;
+    min-width: 100px;
+    text-align: center;
+    padding: 5px 8px;
+    transition: transform 0.3s ease;
+}
+
+.feature-item:hover {
+    transform: translateY(-4px);
+}
+
+/* Feature Icon */
+
+.feature-item i {
+    display: block;
+    color: var(--primary-orange);
+    font-size: 25px;
+    margin-bottom: 6px;
+    transition: transform 0.3s ease;
+}
+
+.feature-item:hover i {
+    transform: scale(1.12);
+}
+
+/* Feature Heading */
+
+.feature-item h6 {
+    color: var(--text-dark);
+    font-size: 12px;
+    font-weight: 700;
+    margin-bottom: 0;
+    white-space: nowrap;
+}
+
+
+/* =================================
+   ABOUT RESPONSIVE DESIGN
+================================= */
+
+@media (max-width: 991px) {
+
+    .about-section {
+        padding: 30px 0;
+    }
+
+    .about-image-wrapper {
+        height: 200px;
+    }
+
+    .about-content h2 {
+        font-size: 24px;
+    }
+
+    .about-features {
+        gap: 15px;
+    }
+
+    .feature-item {
+        min-width: 90px;
+        padding: 5px;
+    }
+
+    .feature-item h6 {
+        font-size: 11px;
+    }
+
+}
+
+@media (max-width: 767px) {
+
+    .about-section {
+        padding: 40px 0;
+    }
+
+    .about-image-wrapper {
+        height: 230px;
+    }
+
+    .about-content {
+        padding-top: 10px;
+    }
+
+    .about-content h2 {
+        font-size: 27px;
+    }
+
+    .about-content p {
+        font-size: 14px;
+    }
+
+    .about-features {
+        justify-content: space-between;
+        gap: 5px;
+    }
+
+    .feature-item {
+        min-width: 0;
+        flex: 1;
+        padding: 5px 2px;
+    }
+
+    .feature-item i {
+        font-size: 23px;
+    }
+
+    .feature-item h6 {
+        font-size: 10px;
+        white-space: normal;
+    }
+
+}
+
+
+/* =================================
+   OUR POPULAR DISHES SECTION
+================================= */
+
+.popular-section {
+    background-color: var(--bg-light);
+    padding: 45px 0 60px;
+}
+
+.popular-header {
+    text-align: center;
+    margin-bottom: 24px;
+}
+
+.popular-title-wrap {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    margin-bottom: 6px;
+}
+
+.popular-title-wrap span {
+    display: inline-block;
+    width: 28px;
+    height: 2px;
+    background-color: var(--primary-orange);
+}
+
+.popular-header h2 {
+    color: var(--text-dark);
+    font-family: Georgia, serif;
+    font-size: 28px;
+    font-weight: 700;
+    margin-bottom: 0;
+}
+
+.popular-header p {
+    color: var(--text-muted);
+    font-size: 13px;
+    margin-bottom: 0;
+}
+
+/* Dish Card */
+
+.dish-card {
+    background-color: var(--bg-card);
+    border-radius: 14px;
+    padding: 10px;
+    box-shadow: 0 4px 14px rgba(30, 25, 22, 0.06);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    height: 100%;
+}
+
+.dish-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 20px rgba(30, 25, 22, 0.1);
+}
+
+/* Dish Image & Wishlist Button */
+
+.dish-img-wrapper {
+    position: relative;
+    width: 100%;
+    height: 155px;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.dish-img-wrapper img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.wishlist-btn {
+    position: absolute;
+    top: 8px;
+    right: 8px;
+    width: 30px;
+    height: 30px;
+    border: none;
+    border-radius: 50%;
+    background-color: var(--bg-card);
+    color: var(--text-dark);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 14px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+    cursor: pointer;
+    transition: transform 0.2s ease, color 0.2s ease;
+}
+
+.wishlist-btn:hover {
+    transform: scale(1.08);
+}
+
+.wishlist-btn.active {
+    color: #E11D48;
+}
+
+/* Dish Details */
+
+.dish-body {
+    padding: 10px 4px 4px;
+}
+
+.dish-title {
+    color: var(--text-dark);
+    font-size: 15px;
+    font-weight: 700;
+    margin-bottom: 6px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.dish-meta {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.dish-price {
+    color: var(--accent-price);
+    font-size: 14px;
+    font-weight: 700;
+}
+
+.dish-rating {
+    color: var(--text-dark);
+    font-size: 13px;
+    font-weight: 600;
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+}
+
+.dish-rating i {
+    color: var(--primary-orange);
+    font-size: 13px;
+}
+
+/* Splide Arrows & Pagination */
+
+.popular-section .splide__arrow {
+    background-color: var(--bg-card);
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.14);
+    opacity: 1;
+}
+
+.popular-section .splide__arrow svg {
+    fill: var(--text-dark);
+}
+
+.popular-section .splide__pagination {
+    bottom: -28px;
+}
+
+.popular-section .splide__pagination__page.is-active {
+    background-color: var(--primary-orange);
+}
+
+@media (max-width: 767px) {
+
+    .popular-section {
+        padding: 35px 0 55px;
+    }
+
+    .popular-header h2 {
+        font-size: 24px;
+    }
+
+    .dish-img-wrapper {
+        height: 170px;
+    }
+
+}
+
+/* =========================
+   OUR MENU SECTION
+========================= */
+
+.menu-section {
+    background-color: var(--bg-light);
+}
+
+/* Section Label ("OUR MENU") */
+.menu-section .section-label {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    color: var(--primary-orange);
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    margin-bottom: 8px;
+}
+
+.menu-section .section-label span {
+    display: inline-block;
+    width: 28px;
+    height: 2px;
+    background-color: var(--primary-orange);
+}
+
+/* Main Heading ("Our Menu") */
+.menu-section .section-heading {
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: 2.2rem;
+    font-weight: 700;
+    color: var(--text-dark);
+    margin-bottom: 6px;
+}
+
+.menu-section .section-subtitle {
+    color: var(--text-muted);
+    font-size: 0.95rem;
+    margin-bottom: 0;
+}
+
+/* Bootstrap Category Pills */
+.menu-pills .nav-link {
+    background-color: var(--bg-card);
+    color: var(--text-dark);
+    border: 1px solid rgba(30, 25, 22, 0.12);
+    border-radius: 8px;
+    padding: 8px 18px;
+    font-size: 0.9rem;
+    font-weight: 600;
+    transition: all 0.25s ease;
+}
+
+.menu-pills .nav-link:hover {
+    border-color: var(--primary-orange);
+    color: var(--primary-orange);
+}
+
+.menu-pills .nav-link.active {
+    background-color: var(--primary-orange);
+    border-color: var(--primary-orange);
+    color: var(--text-light);
+    box-shadow: 0 4px 12px rgba(234, 124, 20, 0.28);
+}
+
+/* Menu Item Card */
+.menu-card {
+    background-color: var(--bg-card);
+    border-radius: 12px;
+    padding: 14px 16px;
+    height: 100%; /* එකම row එකේ cards එකම උසට තියාගන්න */
+    border: 1px solid rgba(30, 25, 22, 0.06);
+    box-shadow: 0 4px 14px rgba(20, 14, 12, 0.04);
+    transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+}
+
+.menu-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(20, 14, 12, 0.08);
+    border-color: rgba(234, 124, 20, 0.3);
+}
+
+/* Card Images (.img-fluid සහ .menu-thumb දෙකටම හරියන්න) */
+.menu-card img,
+.menu-thumb {
+    width: 64px;
+    height: 64px;
+    object-fit: cover;
+    border-radius: 10px;
+    flex-shrink: 0;
+}
+
+/* Item Title & Description */
+.menu-item-title {
+    font-size: 1rem;
+    font-weight: 700;
+    color: var(--text-dark);
+}
+
+.menu-item-desc {
+    font-size: 0.82rem;
+    line-height: 1.4;
+    color: var(--text-muted);
+}
+
+/* Price */
+.menu-price {
+    font-weight: 700;
+    font-size: 1.05rem;
+    color: var(--accent-price);
+    flex-shrink: 0;
+}
+
+/* Mobile Responsive */
+@media (max-width: 576px) {
+    .menu-section .section-heading {
+        font-size: 1.8rem;
+    }
+
+    .menu-pills .nav-link {
+        padding: 6px 14px;
+        font-size: 0.85rem;
+    }
+
+    .menu-card img,
+    .menu-thumb {
+        width: 54px;
+        height: 54px;
+    }
+}
+
+
+/* =================================
+   CUSTOMER REVIEWS SECTION
+================================= */
+
+.customer-reviews-section {
+    background-color: var(--bg-section);
+    padding: 45px 0 50px;
+}
+
+/* Section Header */
+
+.customer-reviews-header {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.customer-reviews-title {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    margin-bottom: 6px;
+}
+
+.customer-reviews-title span {
+    display: inline-block;
+    width: 28px;
+    height: 2px;
+    background-color: var(--primary-orange);
+}
+
+.customer-reviews-title h2 {
+    color: var(--text-dark);
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: 28px;
+    font-weight: 700;
+    margin: 0;
+}
+
+.customer-reviews-header p {
+    color: var(--text-muted);
+    font-size: 13px;
+    margin: 0;
+}
+
+/* Review Card */
+
+.review-card {
+    height: 100%;
+    background-color: var(--bg-card);
+    border: 1px solid rgba(30, 25, 22, 0.05);
+    border-radius: 14px;
+    padding: 18px 18px 16px;
+    box-shadow: 0 4px 14px rgba(20, 14, 12, 0.06);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.review-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 20px rgba(20, 14, 12, 0.10);
+}
+
+/* Customer Photo and Details */
+
+.review-customer {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 14px;
+}
+
+.review-customer img {
+    width: 48px;
+    height: 48px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 2px solid var(--primary-orange);
+}
+
+.review-customer-info h5 {
+    color: var(--text-dark);
+    font-size: 13px;
+    font-weight: 700;
+    margin: 0 0 5px;
+}
+
+/* Star Rating */
+
+.review-stars {
+    display: flex;
+    gap: 3px;
+    color: var(--primary-orange);
+    font-size: 12px;
+}
+
+/* Review Text */
+
+.review-text {
+    color: var(--text-muted);
+    font-size: 13px;
+    line-height: 1.6;
+    margin: 0;
+    font-style: italic;
+}
+
+/* Responsive Design */
+
+@media (max-width: 767px) {
+
+    .customer-reviews-section {
+        padding: 35px 0 40px;
+    }
+
+    .customer-reviews-title {
+        gap: 8px;
+    }
+
+    .customer-reviews-title h2 {
+        font-size: 22px;
+    }
+
+    .customer-reviews-title span {
+        width: 20px;
+    }
+
+    .review-card {
+        padding: 16px;
+    }
+
+}
+
+
+/* =================================
+   CONTACT & RESERVATION SECTION
+================================= */
+
+.contact-section {
+    background-color: var(--bg-maroon);
+    padding: 40px 0;
+}
+
+
+/* =================================
+   CONTACT SECTION TITLE
+================================= */
+
+.contact-section-header {
+    text-align: center;
+    margin-bottom: 28px;
+}
+
+.contact-section-title {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+}
+
+.contact-section-title span {
+    display: inline-block;
+    width: 35px;
+    height: 2px;
+    background-color: var(--primary-orange);
+}
+
+.contact-section-title h2 {
+    color: var(--text-light);
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: 25px;
+    font-weight: 700;
+    margin-bottom: 0;
+}
+
+.contact-section-header p {
+    color: rgba(255, 255, 255, 0.8);
+    font-size: 12px;
+    margin-top: 8px;
+    margin-bottom: 0;
+}
+
+
+/* =================================
+   CONTACT INFORMATION
+================================= */
+
+.contact-info {
+    padding: 5px 25px 5px 10px;
+}
+
+/* Contact Heading */
+
+.contact-info h2 {
+    color: var(--text-light);
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: 23px;
+    font-weight: 700;
+    margin-bottom: 8px;
+}
+
+/* Contact Description */
+
+.contact-description {
+    color: rgba(255, 255, 255, 0.85);
+    font-size: 12px;
+    line-height: 1.6;
+    max-width: 300px;
+    margin-bottom: 18px;
+}
+
+/* Contact Details */
+
+.contact-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: var(--text-light);
+    font-size: 12px;
+    margin-bottom: 12px;
+}
+
+.contact-item i {
+    color: var(--primary-orange);
+    font-size: 15px;
+    width: 18px;
+}
+
+
+/* =================================
+   RESERVATION FORM
+================================= */
+
+.reservation-wrapper {
+    border-left: 1px solid rgba(255, 255, 255, 0.25);
+    padding: 5px 10px 5px 35px;
+}
+
+/* Reservation Heading */
+
+.reservation-wrapper h2 {
+    color: var(--text-light);
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: 23px;
+    font-weight: 700;
+    margin-bottom: 14px;
+}
+
+
+/* =================================
+   FORM INPUTS
+================================= */
+
+.reservation-form .form-control,
+.reservation-form .form-select {
+    height: 36px;
+    background-color: var(--bg-card);
+    color: var(--text-dark);
+    border: 1px solid #E5E5E5;
+    border-radius: 6px;
+    font-size: 11px;
+    padding: 7px 10px;
+    box-shadow: none;
+}
+
+/* Input Placeholder */
+
+.reservation-form .form-control::placeholder {
+    color: var(--text-muted);
+    opacity: 1;
+}
+
+/* Input Focus */
+
+.reservation-form .form-control:focus,
+.reservation-form .form-select:focus {
+    border-color: var(--primary-orange);
+    box-shadow: 0 0 0 2px rgba(234, 124, 20, 0.2);
+}
+
+
+/* =================================
+   BOOK NOW BUTTON
+================================= */
+
+.btn-book {
+    width: 100%;
+    height: 36px;
+    background-color: var(--primary-orange);
+    color: var(--text-light);
+    border: none;
+    border-radius: 6px;
+    font-size: 12px;
+    font-weight: 700;
+    transition: all 0.3s ease;
+}
+
+.btn-book:hover {
+    background-color: var(--primary-orange-hover);
+    color: var(--text-light);
+    transform: translateY(-2px);
+}
+
+
+/* =================================
+   CONTACT RESPONSIVE DESIGN
+================================= */
+
+/* Tablet */
+
+@media (max-width: 991px) {
+
+    .contact-info {
+        padding-right: 15px;
+    }
+
+    .reservation-wrapper {
+        padding-left: 20px;
+    }
+
+    .contact-section-title h2 {
+        font-size: 23px;
+    }
+
+}
+
+
+/* Mobile */
+
+@media (max-width: 767px) {
+
+    .contact-section {
+        padding: 35px 0;
+    }
+
+    /* Section Title */
+
+    .contact-section-header {
+        margin-bottom: 22px;
+    }
+
+    .contact-section-title {
+        gap: 8px;
+    }
+
+    .contact-section-title h2 {
+        font-size: 21px;
+    }
+
+    .contact-section-title span {
+        width: 22px;
+    }
+
+    /* Contact Information */
+
+    .contact-info {
+        padding: 5px 5px 15px;
+    }
+
+    .contact-info h2 {
+        font-size: 21px;
+    }
+
+    /* Reservation Form */
+
+    .reservation-wrapper {
+        border-left: none;
+        border-top: 1px solid rgba(255, 255, 255, 0.25);
+        padding: 25px 5px 5px;
+    }
+
+    .reservation-wrapper h2 {
+        font-size: 21px;
+    }
+
+}
+
+
+/* ================================
+   FOOTER SECTION
+================================ */
+
+.footer-section {
+    background-color: var(--bg-dark);
+    padding: 20px 0;
+}
+
+/* FOOTER LOGO */
+
+.footer-brand {
+    color: var(--text-light);
+    font-size: 20px;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.footer-brand i {
+    color: var(--primary-orange);
+    margin-right: 5px;
+}
+
+.footer-brand span {
+    color: var(--primary-orange);
+}
+
+/* COPYRIGHT TEXT */
+
+.footer-copyright {
+    color: rgba(255, 255, 255, 0.7);
+    font-size: 12px;
+}
+
+/* SOCIAL MEDIA LINKS */
+
+.footer-social-links {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 15px;
+}
+
+.footer-social-links a {
+    color: var(--text-light);
+    font-size: 17px;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.footer-social-links a:hover {
+    color: var(--primary-orange);
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 767px) {
+
+    .footer-section {
+        padding: 25px 0;
+    }
+
+    .footer-social-links {
+        justify-content: center;
+    }
+
+    .footer-copyright {
+        font-size: 11px;
+    }
+
+}

@@ -1,0 +1,909 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+
+    <!-- Bootsrap CDN(CSS) -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Bootstrap Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css" rel="stylesheet">
+
+    <!-- Splid.JS -->
+    <link href="https://cdn.jsdelivr.net/npm/@splidejs/splide@4.1.4/dist/css/splide.min.css" rel="stylesheet">
+
+    <!-- Custom Style -->
+    <link rel="stylesheet" href="assets/css/style.css">
+
+    <title>FoodieRest | Restaurant</title>
+
+</head>
+
+<body>
+
+<header>
+    <nav class="navbar navbar-expand-lg">
+        <div class="container">
+
+            <a class="navbar-brand" href="#home">
+                <i class="bi bi-shop"></i>
+                Foodie<span>Rest</span>
+            </a>
+
+            <button class="navbar-toggler" type="button"
+                data-bs-toggle="collapse" data-bs-target="#navbarMenu"
+                aria-controls="navbarMenu" aria-expanded="false"
+                aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarMenu">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link active" href="#home">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#specials">Specials</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#menu">Menu</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#reviews">Reviews</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+                </ul>
+
+                <a href="#reservation" class="btn btn-nav ms-lg-3">
+                    <i class="bi bi-calendar-check"></i>
+                    Reserve a Table
+                </a>
+            </div>
+        </div>
+    </nav>
+</header>
+
+<main>
+
+    <!-- HERO SECTION -->
+    <section class="hero-section" id="home">
+        <img src="assets/images/hero.jpg"
+             alt="Delicious burger with fries and drink"
+             class="hero-bg">
+
+        <div class="hero-overlay"></div>
+
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6 col-md-7">
+                    <div class="hero-content">
+
+                        <h5 class="hero-subtitle">
+                            <span></span> WELCOME TO FOODIEREST
+                        </h5>
+
+                        <h1>Delicious Food<br>Great Ambiance</h1>
+
+                        <p>
+                            Experience the perfect blend of taste,
+                            quality and hospitality at FoodieRest.
+                            Fresh ingredients, expertly cooked and
+                            served with love.
+                        </p>
+
+                        <div class="hero-buttons">
+                            <a href="#menu" class="btn btn-menu">
+                                <i class="bi bi-egg-fried"></i> View Menu
+                            </a>
+
+                            <a href="#reservation" class="btn btn-reservation">
+                                <i class="bi bi-calendar-check"></i>
+                                Reserve a Table
+                            </a>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ABOUT US SECTION -->
+    <section class="about-section" id="about">
+        <div class="container">
+
+            <div class="about-header">
+                <div class="about-title-wrap">
+                    <span></span>
+                    <h2>About Us</h2>
+                    <span></span>
+                </div>
+            </div>
+
+            <div class="row align-items-center g-4">
+
+                <div class="col-lg-4 col-md-5">
+                    <div class="about-image-wrapper">
+                        <img src="assets/images/about-us.jpg"
+                             alt="FoodieRest Restaurant Interior"
+                             class="img-fluid about-image">
+                    </div>
+                </div>
+
+                <div class="col-lg-8 col-md-7">
+                    <div class="about-content">
+
+                        <h2>A Place for Food Lovers</h2>
+
+                        <p>
+                            FoodieRest is a modern restaurant that
+                            brings you a unique dining experience
+                            with a variety of delicious dishes,
+                            a cozy ambiance and friendly service.
+                        </p>
+
+                        <div class="about-features">
+                            <div class="feature-item">
+                                <i class="bi bi-egg-fried"></i>
+                                <h6>Quality Food</h6>
+                            </div>
+
+                            <div class="feature-item">
+                                <i class="bi bi-leaf-fill"></i>
+                                <h6>Fresh Ingredients</h6>
+                            </div>
+
+                            <div class="feature-item">
+                                <i class="bi bi-people-fill"></i>
+                                <h6>Friendly Service</h6>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- POPULAR DISHES SECTION -->
+    <section class="popular-section" id="specials">
+        <div class="container">
+
+            <div class="popular-header">
+                <div class="popular-title-wrap">
+                    <span></span>
+                    <h2>Our Popular Dishes</h2>
+                    <span></span>
+                </div>
+                <p>Try our most loved dishes, carefully prepared by our chefs.</p>
+            </div>
+
+            <div id="popular-dishes-slider" class="splide" aria-label="Popular Dishes">
+                <div class="splide__track">
+                    <ul class="splide__list">
+
+                        <li class="splide__slide">
+                            <div class="dish-card">
+                                <div class="dish-img-wrapper">
+                                    <img src="assets/images/popular-dish-1.jpg" alt="Chicken Pasta">
+                                    <button class="wishlist-btn" type="button" aria-label="Add to wishlist">
+                                        <i class="bi bi-heart"></i>
+                                    </button>
+                                </div>
+                                <div class="dish-body">
+                                    <h5 class="dish-title">Chicken Pasta</h5>
+                                    <div class="dish-meta">
+                                        <span class="dish-price">$12.00</span>
+                                        <span class="dish-rating"><i class="bi bi-star-fill"></i> 4.8</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </li>
+
+                        <li class="splide__slide">
+                            <div class="dish-card">
+                                <div class="dish-img-wrapper">
+                                    <img src="assets/images/popular-dish-2.jpg" alt="Beef Burger">
+                                    <button class="wishlist-btn" type="button" aria-label="Add to wishlist">
+                                        <i class="bi bi-heart"></i>
+                                    </button>
+                                </div>
+                                <div class="dish-body">
+                                    <h5 class="dish-title">Beef Burger</h5>
+                                    <div class="dish-meta">
+                                        <span class="dish-price">$10.00</span>
+                                        <span class="dish-rating"><i class="bi bi-star-fill"></i> 4.9</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </li>
+
+                        <li class="splide__slide">
+                            <div class="dish-card">
+                                <div class="dish-img-wrapper">
+                                    <img src="assets/images/popular-dish-3.jpg" alt="Classic Pizza">
+                                    <button class="wishlist-btn" type="button" aria-label="Add to wishlist">
+                                        <i class="bi bi-heart"></i>
+                                    </button>
+                                </div>
+                                <div class="dish-body">
+                                    <h5 class="dish-title">Classic Pizza</h5>
+                                    <div class="dish-meta">
+                                        <span class="dish-price">$14.00</span>
+                                        <span class="dish-rating"><i class="bi bi-star-fill"></i> 4.7</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </li>
+
+                        <li class="splide__slide">
+                            <div class="dish-card">
+                                <div class="dish-img-wrapper">
+                                    <img src="assets/images/popular-dish-4.jpg" alt="Grilled Chicken">
+                                    <button class="wishlist-btn" type="button" aria-label="Add to wishlist">
+                                        <i class="bi bi-heart"></i>
+                                    </button>
+                                </div>
+                                <div class="dish-body">
+                                    <h5 class="dish-title">Grilled Chicken</h5>
+                                    <div class="dish-meta">
+                                        <span class="dish-price">$13.00</span>
+                                        <span class="dish-rating"><i class="bi bi-star-fill"></i> 4.8</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </li>
+
+                        <li class="splide__slide">
+                            <div class="dish-card">
+                                <div class="dish-img-wrapper">
+                                    <img src="assets/images/popular-dish-5.jpg" alt="Seafood Pasta">
+                                    <button class="wishlist-btn" type="button" aria-label="Add to wishlist">
+                                        <i class="bi bi-heart"></i>
+                                    </button>
+                                </div>
+                                <div class="dish-body">
+                                    <h5 class="dish-title">Creamy Seafood Pasta</h5>
+                                    <div class="dish-meta">
+                                        <span class="dish-price">$16.00</span>
+                                        <span class="dish-rating"><i class="bi bi-star-fill"></i> 4.4</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </li>
+
+                        <li class="splide__slide">
+                            <div class="dish-card">
+                                <div class="dish-img-wrapper">
+                                    <img src="assets/images/popular-dish-6.jpg" alt="BBQ Pork Ribs">
+                                    <button class="wishlist-btn" type="button" aria-label="Add to wishlist">
+                                        <i class="bi bi-heart"></i>
+                                    </button>
+                                </div>
+                                <div class="dish-body">
+                                    <h5 class="dish-title">BBQ Pork Ribs</h5>
+                                    <div class="dish-meta">
+                                        <span class="dish-price">$18.00</span>
+                                        <span class="dish-rating"><i class="bi bi-star-fill"></i> 4.3</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </li>
+
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- OUR MENU SECTION -->
+    <section id="menu" class="menu-section py-5">
+        <div class="container">
+
+            <div class="text-center mb-4">
+                <div class="section-label justify-content-center">
+                    <span></span> OUR MENU <span></span>
+                </div>
+                <h2 class="section-heading">Our Menu</h2>
+                <p class="section-subtitle">Explore our wide range of delicious meals.</p>
+            </div>
+
+            <ul class="nav nav-pills menu-pills justify-content-center gap-2 mb-4" id="menuTabs" role="tablist">
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link active" id="all-tab" data-bs-toggle="pill"
+                        data-bs-target="#menu-all" type="button" role="tab">
+                        <i class="bi bi-grid-fill me-1"></i> All
+                    </button>
+                </li>
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link" id="breakfast-tab" data-bs-toggle="pill"
+                        data-bs-target="#menu-breakfast" type="button" role="tab">
+                        <i class="bi bi-cup-hot me-1"></i> Breakfast
+                    </button>
+                </li>
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link" id="lunch-tab" data-bs-toggle="pill"
+                        data-bs-target="#menu-lunch" type="button" role="tab">
+                        <i class="bi bi-egg-fried me-1"></i> Lunch
+                    </button>
+                </li>
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link" id="dinner-tab" data-bs-toggle="pill"
+                        data-bs-target="#menu-dinner" type="button" role="tab">
+                        <i class="bi bi-moon-stars me-1"></i> Dinner
+                    </button>
+                </li>
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link" id="drinks-tab" data-bs-toggle="pill"
+                        data-bs-target="#menu-drinks" type="button" role="tab">
+                        <i class="bi bi-cup-straw me-1"></i> Drinks
+                    </button>
+                </li>
+            </ul>
+
+            <div class="tab-content" id="menuTabsContent">
+
+                <div class="tab-pane fade show active" id="menu-all" role="tabpanel">
+                    <div class="row g-3">
+
+                        <div class="col-lg-4 col-md-6">
+                            <div class="menu-card d-flex align-items-center justify-content-between gap-3">
+                                <div class="d-flex align-items-center gap-3">
+                                    <img src="assets/images/menu-1.jpg" alt="Veg Omelette" class="menu-thumb">
+                                    <div>
+                                        <h5 class="menu-item-title mb-1">Veg Omelette</h5>
+                                        <p class="menu-item-desc mb-0">Healthy omelette with vegetables.</p>
+                                    </div>
+                                </div>
+                                <span class="menu-price">$6.00</span>
+                            </div>
+                        </div>
+
+                        <div class="col-lg-4 col-md-6">
+                            <div class="menu-card d-flex align-items-center justify-content-between gap-3">
+                                <div class="d-flex align-items-center gap-3">
+                                    <img src="assets/images/menu-2.jpg" alt="Chicken Fried Rice" class="menu-thumb">
+                                    <div>
+                                        <h5 class="menu-item-title mb-1">Chicken Fried Rice</h5>
+                                        <p class="menu-item-desc mb-0">Classic fried rice with chicken.</p>
+                                    </div>
+                                </div>
+                                <span class="menu-price">$8.00</span>
+                            </div>
+                        </div>
+
+                        <div class="col-lg-4 col-md-6">
+                            <div class="menu-card d-flex align-items-center justify-content-between gap-3">
+                                <div class="d-flex align-items-center gap-3">
+                                    <img src="assets/images/menu-3.jpg" alt="Grilled Meat Platter" class="menu-thumb">
+                                    <div>
+                                        <h5 class="menu-item-title mb-1">Grilled Meat Platter</h5>
+                                        <p class="menu-item-desc mb-0">Grilled meat with potatoes and vegetables.</p>
+                                    </div>
+                                </div>
+                                <span class="menu-price">$15.00</span>
+                            </div>
+                        </div>
+
+                        <div class="col-lg-4 col-md-6">
+                            <div class="menu-card d-flex align-items-center justify-content-between gap-3">
+                                <div class="d-flex align-items-center gap-3">
+                                    <img src="assets/images/menu-4.jpg" alt="Mint Mojito" class="menu-thumb">
+                                    <div>
+                                        <h5 class="menu-item-title mb-1">Mint Mojito</h5>
+                                        <p class="menu-item-desc mb-0">Refreshing mint and lime drink.</p>
+                                    </div>
+                                </div>
+                                <span class="menu-price">$4.00</span>
+                            </div>
+                        </div>
+
+                        <div class="col-lg-4 col-md-6">
+                            <div class="menu-card d-flex align-items-center justify-content-between gap-3">
+                                <div class="d-flex align-items-center gap-3">
+                                    <img src="assets/images/menu-5.jpg" alt="Berry Pancakes" class="menu-thumb">
+                                    <div>
+                                        <h5 class="menu-item-title mb-1">Berry Pancakes</h5>
+                                        <p class="menu-item-desc mb-0">Pancakes topped with fresh berries.</p>
+                                    </div>
+                                </div>
+                                <span class="menu-price">$7.50</span>
+                            </div>
+                        </div>
+
+                        <div class="col-lg-4 col-md-6">
+                            <div class="menu-card d-flex align-items-center justify-content-between gap-3">
+                                <div class="d-flex align-items-center gap-3">
+                                    <img src="assets/images/menu-6.jpg" alt="Seafood Pasta" class="menu-thumb">
+                                    <div>
+                                        <h5 class="menu-item-title mb-1">Seafood Pasta</h5>
+                                        <p class="menu-item-desc mb-0">Creamy pasta with grilled seafood.</p>
+                                    </div>
+                                </div>
+                                <span class="menu-price">$16.00</span>
+                            </div>
+                        </div>
+
+                        <div class="col-lg-4 col-md-6">
+                            <div class="menu-card d-flex align-items-center justify-content-between gap-3">
+                                <div class="d-flex align-items-center gap-3">
+                                    <img src="assets/images/menu-7.jpg" alt="Chocolate Lava Cake" class="menu-thumb">
+                                    <div>
+                                        <h5 class="menu-item-title mb-1">Chocolate Lava Cake</h5>
+                                        <p class="menu-item-desc mb-0">Warm chocolate cake with vanilla ice cream.</p>
+                                    </div>
+                                </div>
+                                <span class="menu-price">$6.50</span>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+                <div class="tab-pane fade" id="menu-breakfast" role="tabpanel">
+                    <div class="row g-3">
+                        <div class="col-lg-4 col-md-6">
+                            <div class="menu-card d-flex align-items-center justify-content-between gap-3">
+                                <div class="d-flex align-items-center gap-3">
+                                    <img src="assets/images/menu-1.jpg" alt="Veg Omelette" class="menu-thumb">
+                                    <div>
+                                        <h5 class="menu-item-title mb-1">Veg Omelette</h5>
+                                        <p class="menu-item-desc mb-0">Healthy omelette with vegetables.</p>
+                                    </div>
+                                </div>
+                                <span class="menu-price">$6.00</span>
+                            </div>
+                        </div>
+                        <div class="col-lg-4 col-md-6">
+                            <div class="menu-card d-flex align-items-center justify-content-between gap-3">
+                                <div class="d-flex align-items-center gap-3">
+                                    <img src="assets/images/menu-5.jpg" alt="Berry Pancakes" class="menu-thumb">
+                                    <div>
+                                        <h5 class="menu-item-title mb-1">Berry Pancakes</h5>
+                                        <p class="menu-item-desc mb-0">Pancakes topped with fresh berries.</p>
+                                    </div>
+                                </div>
+                                <span class="menu-price">$7.50</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="tab-pane fade" id="menu-lunch" role="tabpanel">
+                    <div class="row g-3">
+                        <div class="col-lg-4 col-md-6">
+                            <div class="menu-card d-flex align-items-center justify-content-between gap-3">
+                                <div class="d-flex align-items-center gap-3">
+                                    <img src="assets/images/menu-2.jpg" alt="Chicken Fried Rice" class="menu-thumb">
+                                    <div>
+                                        <h5 class="menu-item-title mb-1">Chicken Fried Rice</h5>
+                                        <p class="menu-item-desc mb-0">Classic fried rice with chicken.</p>
+                                    </div>
+                                </div>
+                                <span class="menu-price">$8.00</span>
+                            </div>
+                        </div>
+                        <div class="col-lg-4 col-md-6">
+                            <div class="menu-card d-flex align-items-center justify-content-between gap-3">
+                                <div class="d-flex align-items-center gap-3">
+                                    <img src="assets/images/menu-3.jpg" alt="Grilled Meat Platter" class="menu-thumb">
+                                    <div>
+                                        <h5 class="menu-item-title mb-1">Grilled Meat Platter</h5>
+                                        <p class="menu-item-desc mb-0">Grilled meat with potatoes and vegetables.</p>
+                                    </div>
+                                </div>
+                                <span class="menu-price">$15.00</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="tab-pane fade" id="menu-dinner" role="tabpanel">
+                    <div class="row g-3">
+                        <div class="col-lg-4 col-md-6">
+                            <div class="menu-card d-flex align-items-center justify-content-between gap-3">
+                                <div class="d-flex align-items-center gap-3">
+                                    <img src="assets/images/menu-3.jpg" alt="Grilled Meat Platter" class="menu-thumb">
+                                    <div>
+                                        <h5 class="menu-item-title mb-1">Grilled Meat Platter</h5>
+                                        <p class="menu-item-desc mb-0">Grilled meat with potatoes and vegetables.</p>
+                                    </div>
+                                </div>
+                                <span class="menu-price">$15.00</span>
+                            </div>
+                        </div>
+                        <div class="col-lg-4 col-md-6">
+                            <div class="menu-card d-flex align-items-center justify-content-between gap-3">
+                                <div class="d-flex align-items-center gap-3">
+                                    <img src="assets/images/menu-6.jpg" alt="Seafood Pasta" class="menu-thumb">
+                                    <div>
+                                        <h5 class="menu-item-title mb-1">Seafood Pasta</h5>
+                                        <p class="menu-item-desc mb-0">Creamy pasta with grilled seafood.</p>
+                                    </div>
+                                </div>
+                                <span class="menu-price">$16.00</span>
+                            </div>
+                        </div>
+                        <div class="col-lg-4 col-md-6">
+                            <div class="menu-card d-flex align-items-center justify-content-between gap-3">
+                                <div class="d-flex align-items-center gap-3">
+                                    <img src="assets/images/menu-7.jpg" alt="Chocolate Lava Cake" class="menu-thumb">
+                                    <div>
+                                        <h5 class="menu-item-title mb-1">Chocolate Lava Cake</h5>
+                                        <p class="menu-item-desc mb-0">Warm chocolate cake with vanilla ice cream.</p>
+                                    </div>
+                                </div>
+                                <span class="menu-price">$6.50</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="tab-pane fade" id="menu-drinks" role="tabpanel">
+                    <div class="row g-3">
+                        <div class="col-lg-4 col-md-6">
+                            <div class="menu-card d-flex align-items-center justify-content-between gap-3">
+                                <div class="d-flex align-items-center gap-3">
+                                    <img src="assets/images/menu-4.jpg" alt="Mint Mojito" class="menu-thumb">
+                                    <div>
+                                        <h5 class="menu-item-title mb-1">Mint Mojito</h5>
+                                        <p class="menu-item-desc mb-0">Refreshing mint and lime drink.</p>
+                                    </div>
+                                </div>
+                                <span class="menu-price">$4.00</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- CUSTOMER REVIEWS SECTION -->
+    <section class="customer-reviews-section" id="reviews">
+        <div class="container">
+
+            <div class="customer-reviews-header">
+                <div class="customer-reviews-title">
+                    <span></span>
+                    <h2>What Our Customers Say</h2>
+                    <span></span>
+                </div>
+                <p>Real feedback from our valued customers.</p>
+            </div>
+
+            <div class="row g-4">
+
+                <!-- Review Card 01 -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="review-card">
+                        <div class="review-customer">
+                            <img src="assets/images/customers/kasun.jpg" alt="Kasun Perera">
+                            <div class="review-customer-info">
+                                <h5>Kasun Perera</h5>
+                                <div class="review-stars" aria-label="5 out of 5 stars">
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                </div>
+                            </div>
+                        </div>
+                        <p class="review-text">
+                            "Amazing food and great service!
+                            The burger was absolutely delicious."
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Review Card 02 -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="review-card">
+                        <div class="review-customer">
+                            <img src="assets/images/customers/nimali.jpg" alt="Nimali Fernando">
+                            <div class="review-customer-info">
+                                <h5>Nimali Fernando</h5>
+                                <div class="review-stars" aria-label="5 out of 5 stars">
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                </div>
+                            </div>
+                        </div>
+                        <p class="review-text">
+                            "A very cozy place with a wide menu.
+                            Highly recommended!"
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Review Card 03 -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="review-card">
+                        <div class="review-customer">
+                            <img src="assets/images/customers/saduni.jpg" alt="Saduni Vidarshana">
+                            <div class="review-customer-info">
+                                <h5>Saduni Vidarshana</h5>
+                                <div class="review-stars" aria-label="5 out of 5 stars">
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                </div>
+                            </div>
+                        </div>
+                        <p class="review-text">
+                            "Fresh ingredients and excellent taste.
+                            I'll definitely come again."
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+    </section>
+
+    <!-- Contact Section -->
+    
+    <!-- =========================
+        CONTACT & RESERVATION SECTION
+    ========================== -->
+
+    <section class="contact-section" id="contact">
+
+        <div class="container">
+
+            <!-- Section Title -->
+            <div class="contact-section-header">
+
+                <div class="contact-section-title">
+                    <span></span>
+                    <h2>Reservation & Contacts</h2>
+                    <span></span>
+                </div>
+
+                <p>Get in touch with us or reserve your table today.</p>
+
+            </div>
+
+            <div class="row align-items-center g-4">
+
+                <!-- LEFT: CONTACT INFORMATION -->
+                <div class="col-lg-6 col-md-6">
+
+                    <div class="contact-info">
+
+                        <h2>Get in Touch</h2>
+
+                        <p class="contact-description">
+                            Have a question or want to make a reservation?
+                            We're here to help!
+                        </p>
+
+                        <!-- Phone -->
+                        <div class="contact-item">
+                            <i class="bi bi-telephone-fill"></i>
+                            <span>+94 753459726</span>
+                        </div>
+
+                        <!-- Email -->
+                        <div class="contact-item">
+                            <i class="bi bi-envelope-fill"></i>
+                            <span>foodie.rest@gmail.com</span>
+                        </div>
+
+                        <!-- Location -->
+                        <div class="contact-item">
+                            <i class="bi bi-geo-alt-fill"></i>
+                            <span>Colombo, Sri Lanka</span>
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- RIGHT: RESERVATION FORM -->
+                <div class="col-lg-6 col-md-6">
+
+                    <div class="reservation-wrapper">
+
+                        <h2>Reserve a Table</h2>
+
+                        <form class="reservation-form" action="#" method="post">
+
+                            <div class="row g-3">
+
+                                <!-- Customer Name -->
+                                <div class="col-md-6">
+
+                                    <input
+                                        type="text"
+                                        name="name"
+                                        id="name"
+                                        class="form-control"
+                                        placeholder="Your Name"
+                                        autocomplete="name"
+                                        required>
+
+                                </div>
+
+                                <!-- Reservation Date -->
+                                <div class="col-md-6">
+
+                                    <input
+                                        type="date"
+                                        name="date"
+                                        id="date"
+                                        class="form-control"
+                                        autocomplete="date"
+                                        required>
+
+                                </div>
+
+                                <!-- Reservation Time -->
+                                <div class="col-md-6">
+
+                                    <input
+                                        type="time"
+                                        name="time"
+                                        id="time"
+                                        class="form-control"
+                                        autocomplete="time"
+                                        required>
+
+                                </div>
+
+                                <!-- Number of Guests -->
+                                <div class="col-md-6">
+
+                                    <select
+                                        name="guest"
+                                        id="guest"
+                                        class="form-select"
+                                        autocomplete="guest"
+                                        required>
+
+                                        <option value="" selected disabled>
+                                            Number of Guests
+                                        </option>
+
+                                        <option value="1">1 Guest</option>
+                                        <option value="2">2 Guests</option>
+                                        <option value="3">3 Guests</option>
+                                        <option value="4">4 Guests</option>
+                                        <option value="5">5 Guests</option>
+                                        <option value="6">6 Guests</option>
+                                        <option value="7">7+ Guests</option>
+
+                                    </select>
+
+                                </div>
+
+                                <!-- Book Now Button -->
+                                <div class="col-12">
+
+                                    <button type="submit" class="btn btn-book">
+
+                                        <i class="bi bi-calendar-check"></i>
+                                        Book Now
+
+                                    </button>
+
+                                </div>
+
+                            </div>
+
+                        </form>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+</main>
+
+
+<!-- FOOTER SECTION -->
+<footer class="footer-section">
+
+    <div class="container">
+
+        <div class="row align-items-center g-3">
+
+            <!-- Footer Logo -->
+            <div class="col-lg-4 col-md-4 col-12 text-center text-md-start">
+
+                <a class="footer-brand" href="#home">
+
+                    <i class="bi bi-shop"></i>
+
+                    Foodie<span>Rest</span>
+
+                </a>
+
+            </div>
+
+            <!-- Copyright -->
+            <div class="col-lg-4 col-md-4 col-12">
+
+                <p class="footer-copyright text-center mb-0">
+
+                    Created By: Lakshitha Sandeepa <br>
+
+                    &copy; 2026 FoodieRest.
+                    All Rights Reserved.
+
+                </p>
+
+            </div>
+
+            <!-- Social Media Links -->
+            <div class="col-lg-4 col-md-4 col-12">
+
+                <div class="footer-social-links">
+
+                    <a href="https://www.facebook.com/"
+                       aria-label="Facebook"
+                       target="_blank"
+                       rel="noopener noreferrer">
+
+                        <i class="bi bi-facebook"></i>
+
+                    </a>
+
+                    <a href="https://www.instagram.com/"
+                       aria-label="Instagram"
+                       target="_blank"
+                       rel="noopener noreferrer">
+
+                        <i class="bi bi-instagram"></i>
+
+                    </a>
+
+                    <a href="https://www.youtube.com/"
+                       aria-label="YouTube"
+                       target="_blank"
+                       rel="noopener noreferrer">
+
+                        <i class="bi bi-youtube"></i>
+
+                    </a>
+
+                    <a href="https://www.linkedin.com/"
+                       aria-label="LinkedIn"
+                       target="_blank"
+                       rel="noopener noreferrer">
+
+                        <i class="bi bi-linkedin"></i>
+
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</footer>
+
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@splidejs/splide@4.1.4/dist/js/splide.min.js"></script>
+<script src="assets/js/script.js"></script>
+
+</body>
+</html>
